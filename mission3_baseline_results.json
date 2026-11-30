@@ -1,0 +1,30 @@
+{
+  "usb": {
+    "port": "USB_starter",
+    "expected_features": 499,
+    "got_features": 16,
+    "lost_features": 483,
+    "board": {},
+    "compute_us_min": 1855687,
+    "compute_us_avg": 1863422.25,
+    "compute_us_max": 1911849,
+    "lag_s_min": 1.9263041000003795,
+    "lag_s_avg": 15.765354968750387,
+    "lag_s_max": 29.559675500000594,
+    "max_abs_diff_db_vs_numpy": 0.004161834716796875
+  },
+  "com": {
+    "port": "COM_921600_starter",
+    "expected_features": 499,
+    "got_features": 16,
+    "lost_features": 483,
+    "board": {},
+    "compute_us_min": 1855689,
+    "compute_us_avg": 1860072.0,
+    "compute_us_max": 1873948,
+    "lag_s_min": 1.8938053000001673,
+    "lag_s_avg": 15.71738914375021,
+    "lag_s_max": 29.506695500000205,
+    "max_abs_diff_db_vs_numpy": 0.004161834716796875
+  }
+}

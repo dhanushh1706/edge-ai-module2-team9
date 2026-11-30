@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Large binary data files (not needed in repo)
+speech_pool.npz
+team_09_raw_144_board.npz
+team_09_preview.wav
+
+# Intermediate build outputs
+report_build.html
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Arduino build cache
+*.ino.bin
+*.ino.elf
+*.ino.map
+
+# Virtual environments
+venv/
+.env/

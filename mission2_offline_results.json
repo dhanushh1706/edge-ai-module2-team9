@@ -1,0 +1,102 @@
+{
+  "aliasing": {
+    "silence_id": 120,
+    "peak_48k_hz": 5935.0,
+    "peak_48k_db": -27.300602260925224,
+    "peak_8k_no_aa_hz": 2065.0,
+    "peak_8k_no_aa_db": -27.27244226098623,
+    "expected_alias_8000_minus_f": 2065.0,
+    "peak_8k_aa_hz": 2365.0,
+    "peak_8k_aa_db": -74.13347319333312
+  },
+  "sqnr": {
+    "word_on": {
+      "peak_abs": 0.6802162528038025,
+      "rms": 0.06804690510034561,
+      "i16_S1.0": {
+        "sqnr_db": 77.701,
+        "clipped_samples": 0
+      },
+      "i8_S1.0": {
+        "sqnr_db": 29.553,
+        "clipped_samples": 0
+      },
+      "i8_S0.5": {
+        "sqnr_db": 25.294,
+        "clipped_samples": 27
+      },
+      "i8_S0.25": {
+        "sqnr_db": 12.127,
+        "clipped_samples": 231
+      },
+      "i8_S0.1": {
+        "sqnr_db": 5.441,
+        "clipped_samples": 1166
+      },
+      "i8_S0.05": {
+        "sqnr_db": 3.152,
+        "clipped_samples": 2990
+      }
+    },
+    "silence": {
+      "peak_abs": 0.064604751765728,
+      "rms": 0.031641725450754166,
+      "i16_S1.0": {
+        "sqnr_db": 71.116,
+        "clipped_samples": 0
+      },
+      "i8_S1.0": {
+        "sqnr_db": 22.884,
+        "clipped_samples": 0
+      },
+      "i8_S0.5": {
+        "sqnr_db": 28.883,
+        "clipped_samples": 0
+      },
+      "i8_S0.25": {
+        "sqnr_db": 34.877,
+        "clipped_samples": 0
+      },
+      "i8_S0.1": {
+        "sqnr_db": 42.868,
+        "clipped_samples": 0
+      },
+      "i8_S0.05": {
+        "sqnr_db": 29.105,
+        "clipped_samples": 984
+      }
+    }
+  },
+  "clip_peaks_16k": {
+    "max_all": 0.7197098135948181,
+    "median_word": 0.5311377644538879,
+    "p95_word": 0.6975845426321029,
+    "p99_word": 0.7182044649124145
+  },
+  "starter_info": {
+    "cpu_mhz": 240,
+    "heap_free": 256208,
+    "heap_largest": 204788,
+    "psram_size": 0,
+    "psram_free": 0,
+    "psram_largest": 0,
+    "flash_chip": 16777216,
+    "fs_total": 1441792,
+    "fs_used": 1163264,
+    "stored": 0,
+    "where": "none"
+  },
+  "starter_storage_probe": {
+    "psram_starter": "ERR no psram (Tools > PSRAM)",
+    "sram_204788": "ERR alloc sram want=204788 largest=159732",
+    "sram_196596": "ERR alloc sram want=196596 largest=159732",
+    "sram_188404": "ERR alloc sram want=188404 largest=155636",
+    "sram_180212": "ERR alloc sram want=180212 largest=155636",
+    "sram_180000": "ERR alloc sram want=180000 largest=151540",
+    "sram_160000": "ERR alloc sram want=160000 largest=151540",
+    "sram_150000": "ERR alloc sram want=150000 largest=147444",
+    "sram_128000": "OK"
+  },
+  "max_sram_bytes_ok": 128000,
+  "max_sram_seconds_16k_i16": 4.0
+}

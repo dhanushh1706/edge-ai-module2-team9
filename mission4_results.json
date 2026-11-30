@@ -1,0 +1,62 @@
+{
+  "team": 9,
+  "predicted": {
+    "samples": 2304000,
+    "data_packets": 7200,
+    "frames_ok": 7201,
+    "expected_features": 7199,
+    "bytes": 4608000,
+    "crc_hex": "d7526ea4"
+  },
+  "actual_laptop": {
+    "packets_sent": 7200,
+    "bytes_sent": 4608000,
+    "send_seconds": 144.00253109999994,
+    "expected_features": 7199,
+    "got_features": 7199,
+    "lost_features": 0,
+    "bad_crc_back": 0,
+    "lag_s_avg": 0.014794982927977452,
+    "lag_s_max": 0.01622179999958462
+  },
+  "board": {
+    "why": "end",
+    "frames_ok": 7201,
+    "bad_crc": 0,
+    "bad_len": 0,
+    "seq_gaps": 0,
+    "dup": 0,
+    "samples": 2304000,
+    "stored": 4608000,
+    "where": "psram",
+    "store_full": 0,
+    "features": 7199,
+    "max_us": 651,
+    "avg_us": 593,
+    "uart_errors": 0,
+    "ms": 143990
+  },
+  "save": {
+    "n": 4608000,
+    "us": 15365304,
+    "crc": 3612503716
+  },
+  "crc_flash": {
+    "where": "flash",
+    "n": 4608000,
+    "crc": 3612503716
+  },
+  "dataset": {
+    "total_frames_received": 7199,
+    "straddling_dropped": 143,
+    "clean_frames": 7056,
+    "frames_per_class": {
+      "on": 1176,
+      "off": 1176,
+      "stop": 1176,
+      "go": 1176,
+      "_unknown": 1176,
+      "_silence": 1176
+    }
+  }
+}

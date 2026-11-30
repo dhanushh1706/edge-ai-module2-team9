@@ -1,0 +1,70 @@
+{
+  "tag": "after",
+  "ok_board": {
+    "why": "end",
+    "frames_ok": 801,
+    "bad_crc": 0,
+    "bad_len": 0,
+    "seq_gaps": 0,
+    "dup": 0,
+    "samples": 256000,
+    "stored": 0,
+    "where": "none",
+    "store_full": 0,
+    "features": 799,
+    "max_us": 650,
+    "avg_us": 592,
+    "uart_errors": 0,
+    "ms": 3998
+  },
+  "skip_board": {
+    "why": "end",
+    "frames_ok": 798,
+    "bad_crc": 0,
+    "bad_len": 0,
+    "seq_gaps": 3,
+    "dup": 0,
+    "samples": 255040,
+    "stored": 0,
+    "where": "none",
+    "store_full": 0,
+    "features": 794,
+    "max_us": 646,
+    "avg_us": 594,
+    "uart_errors": 0,
+    "ms": 3999
+  },
+  "ok_expected_features": 799,
+  "skip_expected_features": 799,
+  "skip_got_features": 794,
+  "skip_lost_features": 5,
+  "sample_after_pkt12_firsts": [
+    2560,
+    3840,
+    4160,
+    4480,
+    4800,
+    5120
+  ],
+  "sample_after_pkt200_firsts": [
+    63040,
+    63360,
+    64320,
+    64640,
+    64960,
+    65280,
+    65600,
+    65920
+  ],
+  "orig_last_first_sample": 255360,
+  "skip_last_first_sample": 255360,
+  "end_shift_samples": 0,
+  "missing_first_samples": [
+    2880,
+    3200,
+    3520,
+    63680,
+    64000
+  ],
+  "missing_count": 5
+}
